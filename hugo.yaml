@@ -1,7 +1,5 @@
-baseurl: "https://blog.chenjr.top"
 languageCode: "zh-cn"
-title: "Kevin's Blog"
-theme: "hugo-tania"
+title: "xxgj's Blog"
 paginate: 6
 
 params:
@@ -15,9 +13,9 @@ params:
   # Default to true
   enableFootnotes: true
   
-  siteName: "Kevin's Blog"
-  siteDesc: "Kevin Chen"
-  author: "Kevin Chen"
+  siteName: "xxgj's Blog"
+  siteDesc: "xxgj"
+  author: "xxgj"
 
 
   # Limit how many categories filter show above search input.
@@ -29,7 +27,7 @@ params:
     dev-to:
     email: xxgj@outlook.com
     facebook:
-    github: https://github.com/kevinchen147
+    github: https://github.com/xxgj
     instagram:
     linkedin:
     medium:
@@ -46,11 +44,8 @@ params:
     provider: giscus
 
     giscus:
-      repo: kevinchen147/kevinchen147.github.io
+      repo: xxgj/xxgj.github.io
       id: MDEwOlJlcG9zaXRvcnkyMTMzNDIzMDI=
-      category:
-        name: General
-        id: DIC_kwDODLdYXs4B_XnR
   
   # Mathjax
   mathjax: true
