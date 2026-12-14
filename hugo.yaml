@@ -1,7 +1,7 @@
 baseURL: "https://xxgj.github.io/"
 locale: "zh-cn"
 defaultContentLanguage: "zh-cn"
-theme: "PaperMod"
+theme: "hugo-tania"
 title: "xxgj's Blog"
 paginate: 6
 
