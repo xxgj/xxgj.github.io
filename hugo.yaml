@@ -1,4 +1,7 @@
-languageCode: "zh-cn"
+baseURL: "https://xxgj.github.io/"
+locale: "zh-cn"
+defaultContentLanguage: "zh-cn"
+theme: "PaperMod"
 title: "xxgj's Blog"
 paginate: 6
 
