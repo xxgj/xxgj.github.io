@@ -22,9 +22,6 @@ jobs:
           hugo-version: latest
           extended: true
 
-      - name: Setup Dart Sass
-        run: sudo npm install -g sass-embedded
-
       - name: Build
         run: hugo --minify
 
