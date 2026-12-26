@@ -6,6 +6,9 @@ title: "xxgj's Blog"
 paginate: 6
 
 params:
+  mainSections:
+    - post
+
   # Emoji will show before the blog title on site navbar.
   titleEmoji: 🤪
 
