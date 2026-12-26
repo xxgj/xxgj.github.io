@@ -46,6 +46,9 @@ params:
     giscus:
       repo: xxgj/xxgj.github.io
       id: MDEwOlJlcG9zaXRvcnkyMTMzNDIzMDI=
+      category:
+        name: General
+        id: DIC_kwDODLdYXs4B_XnR
   
   # Mathjax
   mathjax: true
